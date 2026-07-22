@@ -1,1 +1,1 @@
-Suvu Panel Loader Files
+Files
